@@ -1,0 +1,53 @@
+name: CANSLIM nightly
+
+on:
+  schedule:
+    - cron: "17 22 * * 1-5"     # 22:17 UTC Mon-Fri = 01:17 Riyadh, after the US close
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: canslim
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: canslim
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      MAX_FUND: "2600"   # rolling refresh: each company is re-read about once a week
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: canslim
+      - name: Put the code in place
+        working-directory: .
+        run: |
+          cp -r private/canslim/engine private/canslim/requirements.txt canslim/
+          rm -rf private
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: canslim/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Build CANSLIM data
+        run: python -m engine.build
+      - name: Save results
+        run: |
+          git config user.name "canslim-bot"
+          git config user.email "canslim-bot@users.noreply.github.com"
+          git add -A data site/data
+          git commit -m "CANSLIM data $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep $((i*10)); done; exit 1

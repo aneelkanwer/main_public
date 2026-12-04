@@ -1,0 +1,13 @@
+public/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+# code lives in the private repo; the jobs copy it in at run time
+private/
+canslim/engine/
+canslim/tests/
+canslim/requirements.txt
+sushi/engine/
+sushi/tests/
+sushi/requirements.txt

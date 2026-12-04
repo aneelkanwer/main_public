@@ -1,0 +1,56 @@
+name: SUSHI live
+
+on:
+  schedule:
+    - cron: "*/5 * * * 1-5"       # every 5 min, Mon-Fri, all day (ready for 23-hour US trading)
+    - cron: "*/5 22-23 * * 0"     # Sunday evening UTC: the week's first session opens
+    - cron: "*/5 0-1 * * 6"       # early Saturday UTC: Friday's late session
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["sushi/engine/**", ".github/workflows/sushi.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sushi
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: sushi
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: sushi
+      - name: Put the code in place
+        working-directory: .
+        run: |
+          cp -r private/sushi/engine private/sushi/requirements.txt sushi/
+          rm -rf private
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: sushi/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Build SUSHI signals
+        run: python -m engine.build
+      - name: Save results
+        run: |
+          git config user.name "sushi-bot"
+          git config user.email "sushi-bot@users.noreply.github.com"
+          git add -A site/data
+          git commit -m "SUSHI data $(date -u +'%F %H:%M')" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep $((i*10)); done; exit 1
