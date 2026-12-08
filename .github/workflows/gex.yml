@@ -41,4 +41,4 @@ jobs:
       - run: pip install yfinance
       - run: python private/gex/engine/gex.py
         env:
-          LONG_SECS: ${{ startsWith(github.event.schedule, '25 ') && '11400' || '0' }}
+          LONG_SECS: ${{ (startsWith(github.event.schedule, '25 ') || github.event_name == 'workflow_dispatch') && '11400' || '0' }}
