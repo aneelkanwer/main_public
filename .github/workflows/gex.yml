@@ -5,9 +5,9 @@ name: GEX & Pin
 # Markets Hub: refresh every 2 minutes through the whole US session (long jobs of about 3 hours chain one after the other), official close after 16:00 ET.
 on:
   schedule:
-    - cron: "25 13,14 * * 1-5"      # long job: waits for 09:30 ET, then every 2 minutes for about 3 hours
-    - cron: "25 16,17 * * 1-5"      # second long job: picks up and runs to the close
-    - cron: "*/30 14-20 * * 1-5"    # backup: if a long job is missing, a short one still refreshes
+    - cron: "25 13 * * 1-5"         # long job: waits for 09:30 ET, then every 2 minutes for about 3 hours
+    - cron: "25 16 * * 1-5"         # next long job: queues behind the first and takes over
+    - cron: "25 18 * * 1-5"         # last long job: runs to the close
     - cron: "5,20 21 * * 1-5"
   workflow_dispatch:
 
@@ -41,4 +41,4 @@ jobs:
       - run: pip install yfinance
       - run: python private/gex/engine/gex.py
         env:
-          LONG_SECS: ${{ github.event.schedule == '25 13,14 * * 1-5' && '11400' || github.event.schedule == '25 16,17 * * 1-5' && '11400' || '0' }}
+          LONG_SECS: ${{ startsWith(github.event.schedule, '25 ') && '11400' || '0' }}
