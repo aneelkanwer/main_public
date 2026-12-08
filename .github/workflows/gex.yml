@@ -2,10 +2,12 @@ name: GEX & Pin
 
 # GEX & Pin for the private main site (moved here 8 Dec 2026 for free minutes). Code stays in aneelkanwer/main; this
 # job checks it out read-only, runs it on Yahoo SPX chains and posts the documents to the site. Same settings as the
-# Markets Hub: refresh every 2 minutes in the US session (each job refreshes at 0, 2 and 4 minutes), official close after 16:00 ET.
+# Markets Hub: refresh every 2 minutes through the whole US session (long jobs of about 3 hours chain one after the other), official close after 16:00 ET.
 on:
   schedule:
-    - cron: "*/5 14-20 * * 1-5"
+    - cron: "25 13,14 * * 1-5"      # long job: waits for 09:30 ET, then every 2 minutes for about 3 hours
+    - cron: "25 16,17 * * 1-5"      # second long job: picks up and runs to the close
+    - cron: "*/30 14-20 * * 1-5"    # backup: if a long job is missing, a short one still refreshes
     - cron: "5,20 21 * * 1-5"
   workflow_dispatch:
 
@@ -16,7 +18,7 @@ concurrency:
 jobs:
   gex:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - name: Get the private code (read-only key)
@@ -38,3 +40,5 @@ jobs:
           python-version: "3.12"
       - run: pip install yfinance
       - run: python private/gex/engine/gex.py
+        env:
+          LONG_SECS: ${{ github.event.schedule == '25 13,14 * * 1-5' && '11400' || github.event.schedule == '25 16,17 * * 1-5' && '11400' || '0' }}
