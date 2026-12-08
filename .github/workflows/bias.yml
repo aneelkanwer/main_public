@@ -1,0 +1,46 @@
+name: Bias & Risk
+
+# Markets Hub › Bias & Risk for the private main site (moved here 8 Dec 2026 for free minutes). Code stays in
+# aneelkanwer/main. The Hub's engines run in Node on Yahoo bars: every 30 minutes while futures trade (the Hub's swing
+# run), at 13:31 UTC (16:31 Riyadh) for the daily lock, and after the US close for the Risk Regime and grading.
+on:
+  schedule:
+    - cron: "3,33 * * * 1-5"
+    - cron: "3,33 22,23 * * 0"
+    - cron: "31 13 * * 1-5"
+    - cron: "17 21 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  group: bias
+  cancel-in-progress: false
+
+jobs:
+  bias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: |
+            gex/engine
+            bias
+            worker.js
+      - name: Site key from the private worker (masked)
+        run: |
+          k=$(grep -o "HOOK_KEY = '[^']*'" private/worker.js | cut -d"'" -f2)
+          echo "::add-mask::$k"; echo "HOOK_KEY=$k" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install yfinance pandas
+      - run: python private/bias/engine/data.py data.json
+      - run: node private/bias/engine/run.js data.json
