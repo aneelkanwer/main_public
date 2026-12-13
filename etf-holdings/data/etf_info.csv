@@ -1,0 +1,16 @@
+etf,name,expense_ratio_pct,rebalance,style,holdings_source
+FFTY,CapForce IBD 50 ETF,0.80,Weekly,IBD 50 index (CAN SLIM growth leaders),Full list as of 2026-10-15 (marketxls.com)
+BOUT,CapForce IBD Breakout Opportunities ETF,0.80,Weekly,IBD Breakout Stocks index,Top 10 only; undated (tickertape.in)
+HYP,Golden Eagle Dynamic Hypergrowth ETF,0.85,Active (daily disclosure),40%+ revenue growth companies,Full list; undated (metatrader.com)
+SPMO,Invesco S&P 500 Momentum ETF,0.13,Semi-annual (Mar/Sep),~100 S&P 500 stocks with highest volatility-adjusted momentum,Full list as of 2026-11-09 (companiesmarketcap.com)
+FYLD,Cambria Foreign Shareholder Yield ETF,0.59,Quarterly (active),~100 equal-weight foreign stocks with high dividends + buybacks + debt paydown,Full list as of 2026-07-31 (SEC N-PORT)
+ARKK,ARK Innovation ETF,0.75,Active (daily disclosure),"Disruptive innovation, ~45 names",Top 10; undated (marketchameleon.com)
+ARKG,ARK Genomic Revolution ETF,0.75,Active (daily disclosure),"Genomics / biotech, ~35 names",Top 10; undated (marketchameleon.com)
+ARKQ,ARK Autonomous Tech & Robotics ETF,0.75,Active (daily disclosure),"Autonomy, robotics, space, ~40 names",Top 10; undated (marketchameleon.com)
+AIEQ,Amplify AI Powered Equity ETF,0.75,Monthly (AI model),"IBM Watson-driven US stock selection, ~160 names",Top 10 as of 2026-09-30 (etfrc.com)
+JGRO,JPMorgan Active Growth ETF,0.44,Active (daily disclosure),"Large-cap growth, ~140 names",Top 10; undated (marketchameleon.com)
+JSML,Janus Henderson Small Cap Growth Alpha ETF,0.30,Quarterly,Small-cap growth factor index,Top 10 as of 2026-09-24 (Yahoo Finance)
+JSMD,Janus Henderson Small/Mid Cap Growth Alpha ETF,0.30,Quarterly,Small/mid-cap growth factor index,Top 6 as of 2026-09-30 (etfrc.com)
+SAWS,AAM Sawgrass US Small Cap Quality Growth ETF,0.55,Active,Small-cap quality growth,Top 6 as of 2026-04-30 (SEC N-PORT via equibles.com)
+ROMO,Strategy Shares Newfound/ReSolve Robust Momentum ETF,0.87,Weekly,Tactical momentum across stock/bond ETFs,Full list; undated (marketchameleon.com)
+SPY,SPDR S&P 500 ETF Trust (benchmark),0.09,Quarterly (index),S&P 500 benchmark,Benchmark only; holdings not tracked

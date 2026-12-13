@@ -1,0 +1,53 @@
+name: ETF Holdings daily
+
+on:
+  schedule:
+    - cron: "41 22 * * 1-5"     # 22:41 UTC Mon-Fri = 01:41 Riyadh, after the US close
+  workflow_dispatch:
+  push:
+    paths: ["etf-holdings/data/holdings_history.csv"]   # the Sunday holdings update rebuilds the page at once
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etf-holdings
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: etf-holdings
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: etf-holdings
+      - name: Put the code in place
+        working-directory: .
+        run: |
+          cp -r private/etf-holdings/engine private/etf-holdings/requirements.txt etf-holdings/
+          rm -rf private
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: etf-holdings/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Build ETF holdings data
+        run: python -m engine.build
+      - name: Save results
+        run: |
+          git config user.name "etf-bot"
+          git config user.email "etf-bot@users.noreply.github.com"
+          git add -A data site/data
+          git commit -m "ETF holdings data $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep $((i*10)); done; exit 1
