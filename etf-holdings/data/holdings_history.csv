@@ -1350,46 +1350,115 @@ week_of,etf,symbol,name,sector,weight_pct,source_as_of,source,complete
 2026-12-14,AIEQ,ANET,Arista Networks,Technology,0.84,2026-12-11,Schwab (top 20),no
 2026-12-14,AIEQ,GEV,GE Vernova,Industrials,0.79,2026-12-11,Schwab (top 20),no
 2026-12-14,AIEQ,MU,Micron Technology Inc,Technology,0.79,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKG,TEM,Tempus AI Inc,Health Care,7.87,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,TXG,10x Genomics Inc,Health Care,7.69,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,TWST,Twist Bioscience Corp,Health Care,7.58,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,ABSI,Absci Corp,Health Care,6.05,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,CRSP,CRISPR Therapeutics AG,Health Care,5.84,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,GH,Guardant Health Inc,Health Care,5.04,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,LLY,Eli Lilly and Co,Health Care,4.55,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,ILMN,Illumina Inc,Health Care,4.48,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,BEAM,Beam Therapeutics Inc,Health Care,4.37,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKG,NTRA,Natera Inc,Health Care,4.26,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,TSLA,Tesla Inc,Consumer Discretionary,11.5,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,SPCX,Space Exploration Technologies,Industrials,9.76,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,TEM,Tempus AI Inc,Health Care,4.9,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,OPENAI,OpenAI,Information Technology,4.76,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,CRCL,Circle Internet Group Inc,Financials,3.67,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,ANT,Anthropic PBC,Information Technology,3.59,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,COIN,Coinbase Global Inc,Financials,3.42,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,TWST,Twist Bioscience Corp,Health Care,3.15,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,SHOP,Shopify Inc,Technology,3.07,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKK,PLTR,Palantir Technologies Inc,Technology,2.83,undated (page checked 2026-12-13; changed vs prior week),marketchameleon.com,no
-2026-12-14,ARKQ,TSLA,Tesla Inc,Consumer Discretionary,12.67,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,SPCX,Space Exploration Technologies,Industrials,10.81,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,KTOS,Kratos Defense & Security,Industrials,5.36,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,RKLB,Rocket Lab Corp,Industrials,4.83,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,AVAV,AeroVironment Inc,Industrials,4.31,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,PLTR,Palantir Technologies Inc,Technology,4.26,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,GOOG,Alphabet Inc Class C,Communication Services,4.04,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,AMZN,Amazon.com Inc,Consumer Discretionary,3.95,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,NVDA,NVIDIA Corp,Technology,3.75,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,LHX,L3Harris Technologies Inc,Industrials,3.7,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,TER,Teradyne Inc,Technology,3.19,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,ACHR,Archer Aviation Inc,Industrials,2.68,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,AMD,Advanced Micro Devices Inc,Technology,2.66,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,DE,Deere & Co,Industrials,2.63,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,TSM,Taiwan Semiconductor Manufacturing (ADR),Technology,2.57,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,TRMB,Trimble Inc,Technology,2.3,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,ANT,Anthropic PBC,Information Technology,2.16,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,LUNR,Intuitive Machines Inc,Industrials,2.06,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,KMTUY,Komatsu Ltd ADR,Industrials,1.85,2026-12-11,Schwab (top 20),no
-2026-12-14,ARKQ,ISRG,Intuitive Surgical Inc,Health Care,1.85,2026-12-11,Schwab (top 20),no
+2026-12-14,ARKG,TEM,TEMPUS AI INC-CL A,Health Care,7.94,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,TXG,10X GENOMICS INC-CLASS A,Health Care,7.88,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,TWST,TWIST BIOSCIENCE CORP,Health Care,7.42,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,ABSI,ABSCI CORP,Health Care,6.0,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,CRSP,CRISPR THERAPEUTICS AG,Health Care,5.63,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,GH,GUARDANT HEALTH INC,Health Care,5.22,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,LLY,ELI LILLY & CO,Health Care,4.56,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,BEAM,BEAM THERAPEUTICS INC,Health Care,4.45,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,ILMN,ILLUMINA INC,Health Care,4.42,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,NTRA,NATERA INC,Health Care,4.27,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,CDNA,CAREDX INC,Health Care,3.55,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,VCYT,VERACYTE INC,,2.93,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,ADPT,ADAPTIVE BIOTECHNOLOGIES,,2.81,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,CMPS,COMPASS PATHWAYS PLC,,2.64,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,SDGR,SCHRODINGER INC,Health Care,2.61,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,NRIX,NURIX THERAPEUTICS INC,,2.31,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,RXRX,RECURSION PHARMACEUTICALS-A,,2.3,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,PRME,PRIME MEDICINE INC,,2.24,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,ANT,ANTHROPIC PBC-CL A,Information Technology,1.91,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,ARCT,ARCTURUS THERAPEUTICS HOLDIN,,1.81,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,NTLA,INTELLIA THERAPEUTICS INC,,1.69,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,IAM,IAMBIC THERAPEUTICS INC,,1.67,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,WGS,GENEDX HOLDINGS CORP,,1.62,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,ALMR,ALAMAR BIOSCIENCES INC,,1.57,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,BFLY,BUTTERFLY NETWORK INC,,1.56,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,IONS,IONIS PHARMACEUTICALS INC,,1.43,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,CERS,CERUS CORP,,1.09,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,MASS,908 DEVICES INC,,1.05,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,KYMR,KYMERA THERAPEUTICS INC,,1.03,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,FRNM,FREENOME INC,,0.97,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,PACB,PACIFIC BIOSCIENCES OF CALIF,,0.97,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,SCTX,SCRIBE THERAPEUTICS INC,,0.95,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,GENB,GENERATE BIOMEDICINES INC,,0.94,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKG,QSI,QUANTUM-SI INC,,0.4,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,TSLA,TESLA INC,Consumer Discretionary,11.49,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,SPCX,SPACE EXPLORATION TECHN-CL A,Industrials,10.11,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,TEM,TEMPUS AI INC-CL A,Health Care,4.92,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,ANT,ANTHROPIC PBC-CL A,Information Technology,3.74,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,CRCL,CIRCLE INTERNET GROUP INC,Financials,3.51,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,SHOP,SHOPIFY INC - CLASS A,Technology,3.31,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,COIN,COINBASE GLOBAL INC -CLASS A,Financials,3.3,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,TWST,TWIST BIOSCIENCE CORP,Health Care,3.07,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,PLTR,PALANTIR TECHNOLOGIES INC-A,Technology,2.8,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,XYZ,BLOCK INC,Financials,2.79,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,CBRS,CEREBRAS SYSTEMS INC - A,Information Technology,2.65,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,TXG,10X GENOMICS INC-CLASS A,Health Care,2.62,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,CRSP,CRISPR THERAPEUTICS AG,Health Care,2.59,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,HOOD,ROBINHOOD MARKETS INC - A,Financials,2.59,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,AMZN,AMAZON.COM INC,Consumer Discretionary,2.5,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,AMD,ADVANCED MICRO DEVICES,Technology,2.46,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,META,META PLATFORMS INC-CLASS A,Communication Services,2.33,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,NTLA,INTELLIA THERAPEUTICS INC,,2.28,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,CRWV,COREWEAVE INC-CL A,,2.21,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,NVDA,NVIDIA CORP,Technology,2.13,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,BEAM,BEAM THERAPEUTICS INC,Health Care,2.01,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,RKLB,ROCKET LAB CORP,Industrials,1.77,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,BLSH,BULLISH,,1.38,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,GOOG,ALPHABET INC-CL C,Communication Services,1.23,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,KTOS,KRATOS DEFENSE & SECURITY,Industrials,1.21,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,BWXT,BWX TECHNOLOGIES INC,,1.17,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,NTRA,NATERA INC,Health Care,1.12,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,BMNR,BITMINE IMMERSION TECHNOLOGI,,1.09,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,VCYT,VERACYTE INC,,1.04,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,ACHR,ARCHER AVIATION INC-A,Industrials,1.02,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,NET,CLOUDFLARE INC - CLASS A,Technology,1.02,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,WGS,GENEDX HOLDINGS CORP,,1.0,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,ARKY,ARK ACTIVE AUTOCALL INC ETF,,0.95,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,RXRX,RECURSION PHARMACEUTICALS-A,,0.95,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,TSM,TAIWAN SEMICONDUCTOR-SP ADR,Technology,0.95,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,XE,X-ENERGY INC,,0.85,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,SOFI,SOFI TECHNOLOGIES INC,,0.61,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,CERS,CERUS CORP,,0.21,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKK,PACB,PACIFIC BIOSCIENCES OF CALIF,,0.2,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,TSLA,TESLA INC,Consumer Discretionary,12.6,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,SPCX,SPACE EXPLORATION TECHN-CL A,Industrials,11.13,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,KTOS,KRATOS DEFENSE & SECURITY,Industrials,5.22,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,RKLB,ROCKET LAB CORP,Industrials,4.71,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,PLTR,PALANTIR TECHNOLOGIES INC-A,Technology,4.19,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,AVAV,AEROVIRONMENT INC,Industrials,4.15,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,AMZN,AMAZON.COM INC,Consumer Discretionary,3.95,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,GOOG,ALPHABET INC-CL C,Communication Services,3.94,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,NVDA,NVIDIA CORP,Technology,3.77,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,LHX,L3HARRIS TECHNOLOGIES INC,Industrials,3.68,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,TER,TERADYNE INC,Technology,3.37,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,AMD,ADVANCED MICRO DEVICES,Technology,2.71,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,ACHR,ARCHER AVIATION INC-A,Industrials,2.65,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,TSM,TAIWAN SEMICONDUCTOR-SP ADR,Technology,2.59,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,DE,DEERE & CO,Industrials,2.58,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,TRMB,TRIMBLE INC,Technology,2.26,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,ANT,ANTHROPIC PBC-CL A,Information Technology,2.24,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,AVGO,BROADCOM INC,Information Technology,1.96,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,LUNR,INTUITIVE MACHINES INC,Industrials,1.94,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,ISRG,INTUITIVE SURGICAL INC,Health Care,1.86,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,KMTUY,KOMATSU LTD -SPONS ADR,Industrials,1.84,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,SYM,SYMBOTIC INC,,1.75,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,DASH,DOORDASH INC - A,,1.64,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,BWXT,BWX TECHNOLOGIES INC,,1.63,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,CCJ,CAMECO CORP,,1.39,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,JOBY,JOBY AVIATION INC,,1.31,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,AUR,AURORA INNOVATION INC,,1.22,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,ESLT,ELBIT SYSTEMS LTD,,1.14,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,CAT,CATERPILLAR INC,Industrials,1.09,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,SNPS,SYNOPSYS INC,,0.87,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,XE,X-ENERGY INC,,0.87,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,BIDU,BAIDU INC - SPON ADR,,0.83,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,WRD,WERIDE INC-ADR,,0.81,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,OKLO,OKLO INC,,0.74,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,KDK,KODIAK AI INC,,0.68,2026-12-14,ark-funds.com,yes
+2026-12-14,ARKQ,PONY,PONY AI INC,,0.61,2026-12-14,ark-funds.com,yes
 2026-12-14,BOUT,LIVN,LivaNova PLC,Health Care,7.22,2026-12-11,Schwab (top 20 of 28),no
 2026-12-14,BOUT,DUK,Duke Energy Corp,Utilities,6.91,2026-12-11,Schwab (top 20 of 28),no
 2026-12-14,BOUT,MGNI,Magnite Inc,Communication Services,6.82,2026-12-11,Schwab (top 20 of 28),no
