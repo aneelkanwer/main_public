@@ -62,9 +62,9 @@
   "status": "OK",
   "date": "2026-12-14",
   "last": 10513.65,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "d1": 0.005204020949937105,
+  "mtd": 0.025645903328143316,
+  "ytd": -0.023122858887006936,
   "pe": 11.71,
   "pe_src": "QAT",
   "pe_asof": "Dec 11, 2026"
@@ -73,7 +73,7 @@
   "section": "Regional Indices",
   "name": "Oman (MSM)",
   "symbol": "",
-  "status": "No data for ^MSX30/^MSM30",
+  "status": "No data for MSX:HOME",
   "date": null,
   "last": null,
   "d1": null,
@@ -82,26 +82,21 @@
   "pe": null,
   "pe_src": "",
   "errors": [
-   "^MSX30: ValueError: no quote",
-   "^MSM30: ValueError: no quote"
+   "MSX:HOME: ValueError: MSX 30 not found on msx.om"
   ]
  },
  {
   "section": "Regional Indices",
   "name": "Bahrain (BSE)",
   "symbol": "",
-  "status": "No data for ^BHSEASI/^BAX",
+  "status": "No free public feed",
   "date": null,
   "last": null,
   "d1": null,
   "mtd": null,
   "ytd": null,
   "pe": null,
-  "pe_src": "",
-  "errors": [
-   "^BHSEASI: ValueError: no quote",
-   "^BAX: ValueError: no quote"
-  ]
+  "pe_src": ""
  },
  {
   "section": "Regional Indices",
@@ -110,9 +105,9 @@
   "status": "OK",
   "date": "2026-12-14",
   "last": 49667.1,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "d1": -0.008967502133029104,
+  "mtd": -0.029024802074297695,
+  "ytd": 0.18738520216969246,
   "pe": null,
   "pe_src": ""
  },
