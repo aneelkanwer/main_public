@@ -1,0 +1,16 @@
+name: AJC iShares probe (temporary)
+on: { workflow_dispatch: {} }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"
+          curl -s -L -m 30 -A "$UA" -H "Accept-Language: en-US" -o p.html -w "%{http_code} %{size_download}\n" "https://www.ishares.com/us/products/239612/ishares-msci-brazil-capped-etf"
+          python3 - <<'PY'
+          import re,html
+          t=open('p.html',encoding='utf-8',errors='ignore').read()
+          s=re.sub(r'<[^>]+>',' ',t); s=html.unescape(re.sub(r'\s+',' ',s))
+          for m in re.finditer(r'P/E\s*Ratio.{0,80}',s): print('HIT',m.group(0)); break
+          else: print('NO P/E in HTML; title:', re.search(r'<title>([^<]*)',t).group(1) if '<title>' in t else '-')
+          PY
