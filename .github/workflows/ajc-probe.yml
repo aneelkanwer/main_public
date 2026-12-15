@@ -1,0 +1,14 @@
+name: AJC exchange probe (temporary)
+on: { workflow_dispatch: {} }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"
+          for u in https://www.saudiexchange.sa/wps/portal/saudiexchange/ourmarkets/main-market-watch/indices-performance?locale=en \
+                   https://www.dfm.ae https://www.adx.ae https://www.boursakuwait.com.kw https://www.qe.com.qa \
+                   https://www.msx.om https://www.bahrainbourse.com https://www.egx.com.eg/en/homepage.aspx; do
+            r=$(curl -s -L -m 25 -A "$UA" -o body.html -w "%{http_code} %{size_download}" "$u" || echo "ERR")
+            echo "$r $u"
+          done | tee probe.txt
