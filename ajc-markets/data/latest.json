@@ -2,105 +2,85 @@
  {
   "section": "Regional Indices",
   "name": "Saudi Arabia",
-  "symbol": "",
-  "status": "No data for ^TASI.SR",
-  "date": null,
-  "last": null,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "symbol": "^TASI.SR",
+  "status": "OK",
+  "date": "2026-12-14",
+  "last": 9992.91,
+  "d1": -0.011636348530645102,
+  "mtd": -0.012744630213072483,
+  "ytd": -0.04744969110706743,
   "pe": 14.14,
   "pe_src": "KSA",
-  "errors": [
-   "^TASI.SR: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead."
-  ],
   "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
   "name": "Dubai (DFM)",
-  "symbol": "",
-  "status": "No data for DFMGI.AE",
-  "date": null,
-  "last": null,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "symbol": "DFMGI.AE",
+  "status": "OK",
+  "date": "2026-12-14",
+  "last": 6981.06,
+  "d1": 0.014721400975031385,
+  "mtd": 0.0335864594082802,
+  "ytd": 0.15444949554248422,
   "pe": 11.37,
   "pe_src": "UAE",
-  "errors": [
-   "DFMGI.AE: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead."
-  ],
   "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
   "name": "Abu Dhabi (ADX)",
-  "symbol": "",
-  "status": "No data for FADGI.FGI",
-  "date": null,
-  "last": null,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "symbol": "FADGI.FGI",
+  "status": "OK",
+  "date": "2026-12-14",
+  "last": 10241.96,
+  "d1": 0.009318643199243137,
+  "mtd": 0.01101938436358929,
+  "ytd": 0.02494215789094456,
   "pe": 11.37,
   "pe_src": "UAE",
-  "errors": [
-   "FADGI.FGI: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead."
-  ],
   "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
   "name": "Kuwait (KSE)",
-  "symbol": "",
-  "status": "No data for ^BKP.KW/^BKA.KW",
-  "date": null,
-  "last": null,
+  "symbol": "^BKP.KW",
+  "status": "OK",
+  "date": "2026-12-14",
+  "last": 9097.67,
   "d1": null,
   "mtd": null,
   "ytd": null,
   "pe": 15.98,
   "pe_src": "KWT",
-  "errors": [
-   "^BKP.KW: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead.",
-   "^BKA.KW: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead."
-  ],
   "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
   "name": "Qatar (QE)",
-  "symbol": "",
-  "status": "No data for ^GNRI.QA/^QSI",
-  "date": null,
-  "last": null,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "symbol": "^GNRI.QA",
+  "status": "OK",
+  "date": "2026-12-14",
+  "last": 10513.65,
+  "d1": 0.005204020949937105,
+  "mtd": 0.025645903328143316,
+  "ytd": -0.023122858887006936,
   "pe": 11.71,
   "pe_src": "QAT",
-  "errors": [
-   "^GNRI.QA: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead.",
-   "^QSI: ValueError: no quote"
-  ],
   "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
   "name": "Oman (MSM)",
   "symbol": "",
-  "status": "No data for MSX:HOME",
+  "status": "No free public feed",
   "date": null,
   "last": null,
   "d1": null,
   "mtd": null,
   "ytd": null,
   "pe": null,
-  "pe_src": "",
-  "errors": [
-   "MSX:HOME: ValueError: MSX 30 not found on msx.om"
-  ]
+  "pe_src": ""
  },
  {
   "section": "Regional Indices",
@@ -118,18 +98,15 @@
  {
   "section": "Regional Indices",
   "name": "Egypt (EGX30)",
-  "symbol": "",
-  "status": "No data for ^CASE30",
-  "date": null,
-  "last": null,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "symbol": "^CASE30",
+  "status": "OK",
+  "date": "2026-12-14",
+  "last": 49667.1,
+  "d1": -0.008967502133029104,
+  "mtd": -0.029024802074297695,
+  "ytd": 0.18738520216969246,
   "pe": null,
-  "pe_src": "",
-  "errors": [
-   "^CASE30: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead."
-  ]
+  "pe_src": ""
  },
  {
   "section": "Global Indices",
@@ -314,18 +291,15 @@
  {
   "section": "Global Indices",
   "name": "MSCI EM",
-  "symbol": "",
-  "status": "No data for ^891800-USD-STRD",
-  "date": null,
-  "last": null,
-  "d1": null,
-  "mtd": null,
-  "ytd": null,
+  "symbol": "^891800-USD-STRD",
+  "status": "OK",
+  "date": "2026-12-14",
+  "last": 1449.46,
+  "d1": 0.0057243566170093185,
+  "mtd": -0.048923242477132756,
+  "ytd": 0.032106923389135344,
   "pe": 17.34,
   "pe_src": "EEM",
-  "errors": [
-   "^891800-USD-STRD: ValueError: Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead."
-  ],
   "pe_asof": "Dec 11, 2026"
  },
  {
