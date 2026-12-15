@@ -105,8 +105,9 @@
   "d1": -0.008967502133029104,
   "mtd": -0.029024802074297695,
   "ytd": 0.18738520216969246,
-  "pe": null,
-  "pe_src": ""
+  "pe": 6.12,
+  "pe_src": "MSCI:EGYPT",
+  "pe_asof": "Nov 30, 2026"
  },
  {
   "section": "Global Indices",
