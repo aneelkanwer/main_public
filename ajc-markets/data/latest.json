@@ -12,7 +12,7 @@
   "pe": null,
   "pe_src": "KSA",
   "errors": [
-   "^TASI.SR: ValueError: only 0 completed closes"
+   "^TASI.SR: ValueError: only 1 logged closes"
   ]
  },
  {
@@ -28,7 +28,7 @@
   "pe": null,
   "pe_src": "UAE",
   "errors": [
-   "DFMGI.AE: ValueError: only 0 completed closes"
+   "DFMGI.AE: ValueError: only 1 logged closes"
   ]
  },
  {
@@ -44,8 +44,8 @@
   "pe": null,
   "pe_src": "UAE",
   "errors": [
-   "FADGI.FGI: ValueError: only 0 completed closes",
-   "^FTFADGI: YFPricesMissingError: $^FTFADGI: No data found, symbol may be delisted"
+   "FADGI.FGI: ValueError: only 1 logged closes",
+   "^FTFADGI: ValueError: no quote"
   ]
  },
  {
@@ -61,8 +61,8 @@
   "pe": null,
   "pe_src": "KWT",
   "errors": [
-   "^BKP.KW: ValueError: only 0 completed closes",
-   "^BKA.KW: ValueError: only 0 completed closes"
+   "^BKP.KW: ValueError: only 1 logged closes",
+   "^BKA.KW: ValueError: only 1 logged closes"
   ]
  },
  {
@@ -78,8 +78,8 @@
   "pe": null,
   "pe_src": "QAT",
   "errors": [
-   "^GNRI.QA: ValueError: only 0 completed closes",
-   "^QSI: YFPricesMissingError: $^QSI: No data found, symbol may be delisted"
+   "^GNRI.QA: ValueError: only 1 logged closes",
+   "^QSI: ValueError: no quote"
   ]
  },
  {
@@ -95,8 +95,8 @@
   "pe": null,
   "pe_src": "",
   "errors": [
-   "^MSX30: YFPricesMissingError: $^MSX30: No data found, symbol may be delisted",
-   "^MSM30: YFPricesMissingError: $^MSM30: No data found, symbol may be delisted"
+   "^MSX30: ValueError: no quote",
+   "^MSM30: ValueError: no quote"
   ]
  },
  {
@@ -112,8 +112,8 @@
   "pe": null,
   "pe_src": "",
   "errors": [
-   "^BHSEASI: YFPricesMissingError: $^BHSEASI: No data found, symbol may be delisted",
-   "^BAX: YFPricesMissingError: $^BAX: No data found, symbol may be delisted"
+   "^BHSEASI: ValueError: no quote",
+   "^BAX: ValueError: no quote"
   ]
  },
  {
@@ -129,7 +129,7 @@
   "pe": null,
   "pe_src": "",
   "errors": [
-   "^CASE30: ValueError: only 0 completed closes"
+   "^CASE30: ValueError: only 1 logged closes"
   ]
  },
  {
@@ -314,7 +314,7 @@
   "pe": null,
   "pe_src": "EEM",
   "errors": [
-   "^891800-USD-STRD: ValueError: only 0 completed closes"
+   "^891800-USD-STRD: ValueError: only 1 logged closes"
   ]
  },
  {
