@@ -9,8 +9,9 @@
   "d1": -0.011636348530645102,
   "mtd": -0.012744630213072483,
   "ytd": -0.04744969110706743,
-  "pe": null,
-  "pe_src": "KSA"
+  "pe": 14.14,
+  "pe_src": "KSA",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
@@ -22,8 +23,9 @@
   "d1": 0.014721400975031385,
   "mtd": 0.0335864594082802,
   "ytd": 0.15444949554248422,
-  "pe": null,
-  "pe_src": "UAE"
+  "pe": 11.37,
+  "pe_src": "UAE",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
@@ -35,8 +37,9 @@
   "d1": null,
   "mtd": null,
   "ytd": null,
-  "pe": null,
-  "pe_src": "UAE"
+  "pe": 11.37,
+  "pe_src": "UAE",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
@@ -48,8 +51,9 @@
   "d1": null,
   "mtd": null,
   "ytd": null,
-  "pe": null,
-  "pe_src": "KWT"
+  "pe": 15.98,
+  "pe_src": "KWT",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
@@ -61,8 +65,9 @@
   "d1": null,
   "mtd": null,
   "ytd": null,
-  "pe": null,
-  "pe_src": "QAT"
+  "pe": 11.71,
+  "pe_src": "QAT",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Regional Indices",
@@ -122,7 +127,7 @@
   "mtd": -0.04573020646190207,
   "ytd": 0.009076817822074146,
   "pe": null,
-  "pe_src": "DIA"
+  "pe_src": ""
  },
  {
   "section": "Global Indices",
@@ -135,7 +140,7 @@
   "mtd": -0.04781448799507493,
   "ytd": 0.0028723773201773106,
   "pe": null,
-  "pe_src": "QQQ"
+  "pe_src": ""
  },
  {
   "section": "Global Indices",
@@ -147,8 +152,9 @@
   "d1": -0.011546544259772085,
   "mtd": -0.04903514537654452,
   "ytd": 0.0203170079796946,
-  "pe": null,
-  "pe_src": "SPY"
+  "pe": 26.15,
+  "pe_src": "IVV",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -160,8 +166,9 @@
   "d1": -0.0030766844388021575,
   "mtd": 0.0058437428807918135,
   "ytd": 0.0832007342557155,
-  "pe": null,
-  "pe_src": "EWU"
+  "pe": 18.29,
+  "pe_src": "EWU",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -173,8 +180,9 @@
   "d1": 0.0016875248378149799,
   "mtd": -0.0006053270628921803,
   "ytd": 0.03543877586013022,
-  "pe": null,
-  "pe_src": "EWG"
+  "pe": 17.74,
+  "pe_src": "EWG",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -186,8 +194,9 @@
   "d1": -0.0017265443708613937,
   "mtd": 0.008094395775076091,
   "ytd": 0.008169835956193694,
-  "pe": null,
-  "pe_src": "EWQ"
+  "pe": 18.58,
+  "pe_src": "EWQ",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -199,8 +208,9 @@
   "d1": 0.019438144910542077,
   "mtd": -0.023092626715164988,
   "ytd": 0.16575614303727026,
-  "pe": null,
-  "pe_src": "EWJ"
+  "pe": 18.19,
+  "pe_src": "EWJ",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -212,8 +222,9 @@
   "d1": -0.009832055892573854,
   "mtd": -0.08297261533630884,
   "ytd": 0.015050426687354568,
-  "pe": null,
-  "pe_src": "EWZ"
+  "pe": 10.11,
+  "pe_src": "EWZ",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -225,8 +236,9 @@
   "d1": 0.004722051900656776,
   "mtd": -0.024890832748026503,
   "ytd": -0.12868125457027735,
-  "pe": null,
-  "pe_src": "EWH"
+  "pe": 17.33,
+  "pe_src": "EWH",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -238,8 +250,9 @@
   "d1": 0.013214096360230076,
   "mtd": -0.017224049177795187,
   "ytd": 0.21761588391100517,
-  "pe": null,
-  "pe_src": "EWY"
+  "pe": 16.92,
+  "pe_src": "EWY",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -251,8 +264,9 @@
   "d1": 0.0009608615260832121,
   "mtd": -0.011404837204122886,
   "ytd": -0.08472377810813714,
-  "pe": null,
-  "pe_src": "ASHR"
+  "pe": 16.21,
+  "pe_src": "CNYA",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -264,8 +278,9 @@
   "d1": -0.0010253312272119341,
   "mtd": -0.007089237841583551,
   "ytd": 0.017373787225401616,
-  "pe": null,
-  "pe_src": "EWA"
+  "pe": 20.95,
+  "pe_src": "EWA",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -277,8 +292,9 @@
   "d1": -3.121114766158062e-05,
   "mtd": -0.004922036286797105,
   "ytd": -0.007252409349008504,
-  "pe": null,
-  "pe_src": "INDA"
+  "pe": 23.82,
+  "pe_src": "INDA",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -290,8 +306,9 @@
   "d1": null,
   "mtd": null,
   "ytd": null,
-  "pe": null,
-  "pe_src": "EEM"
+  "pe": 17.34,
+  "pe_src": "EEM",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Global Indices",
@@ -303,8 +320,9 @@
   "d1": -0.009507771093005046,
   "mtd": -0.04117251015851442,
   "ytd": 0.018169917338029418,
-  "pe": null,
-  "pe_src": "URTH"
+  "pe": 23.86,
+  "pe_src": "URTH",
+  "pe_asof": "Dec 11, 2026"
  },
  {
   "section": "Commodity",
