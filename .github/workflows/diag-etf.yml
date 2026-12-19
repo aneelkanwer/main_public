@@ -10,16 +10,22 @@ jobs:
       - run: |
           cat > d.py <<'PY'
           import io, requests, pandas as pd
-          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-          def show(u,h=None):
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36","Accept":"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8","Accept-Language":"en-US,en;q=0.9"}
+          s=requests.Session(); s.headers.update(UA)
+          def show(u,n=300):
               try:
-                  r=requests.get(u,headers=h or UA,timeout=40); print("==",u,r.status_code,r.headers.get('content-type')); print(repr(r.text[:700]))
+                  r=s.get(u,timeout=40); print("==",u,r.status_code,r.headers.get('content-type'),len(r.text)); print(repr(r.text[:n]))
               except Exception as e: print("==",u,"ERR",e)
+          show("https://www.ishares.com/us/products/239710/ishares-russell-2000-etf",100)
           show("https://www.ishares.com/us/products/239710/ishares-russell-2000-etf/1467271812596.ajax?fileType=csv&fileName=IWM_holdings&dataType=fund")
-          show("https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ",{**UA,"Accept":"text/csv,*/*"})
-          show("https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/QQQ/holdings/fund?idType=ticker&interval=monthly&productType=ETF",{**UA,"Accept":"application/json"})
-          for p in ["List_of_S%26P_500_companies","Nasdaq-100"]:
-              T=pd.read_html(io.StringIO(requests.get("https://en.wikipedia.org/wiki/"+p,headers=UA).text))
-              for i,t in enumerate(T[:8]): print(p,i,len(t),list(t.columns)[:8])
+          show("https://www.ishares.com/us/products/239710/fund/1467271812596.ajax?fileType=csv&fileName=IWM_holdings&dataType=fund")
+          show("https://www.invesco.com/us/financial-products/etfs/product-detail?audienceType=Investor&ticker=QQQ",100)
+          show("https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ")
+          show("https://stockanalysis.com/etf/spmo/holdings/",200)
+          for p in ["List_of_NASDAQ-100_companies","Nasdaq-100#Components","Revisions_to_the_S%26P_500"]:
+              try:
+                  T=pd.read_html(io.StringIO(s.get("https://en.wikipedia.org/wiki/"+p).text))
+                  for i,t in enumerate(T[:6]): print(p,i,len(t),list(t.columns)[:8])
+              except Exception as e: print(p,"ERR",e)
           PY
           python d.py
