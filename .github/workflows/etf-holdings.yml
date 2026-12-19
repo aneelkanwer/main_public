@@ -1,4 +1,4 @@
-name: ETF Holdings daily
+name: Index & ETF Inclusions daily
 
 on:
   schedule:
