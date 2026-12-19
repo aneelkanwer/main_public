@@ -30,10 +30,14 @@ jobs:
           repository: aneelkanwer/main
           token: ${{ secrets.MAIN_READ }}
           path: private
-          sparse-checkout: etf-holdings
+          sparse-checkout: |
+            etf-holdings
+            worker.js
       - name: Put the code in place
         working-directory: .
         run: |
+          k=$(grep -o "HOOK_KEY = '[^']*'" private/worker.js | cut -d"'" -f2)
+          echo "::add-mask::$k"; echo "HOOK_KEY=$k" >> "$GITHUB_ENV"
           cp -r private/etf-holdings/engine private/etf-holdings/requirements.txt etf-holdings/
           rm -rf private
       - uses: actions/setup-python@v5
