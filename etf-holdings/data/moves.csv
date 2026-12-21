@@ -1,1 +1,26 @@
 date,etf,s,n,act,w0,w1
+2026-12-21,SPY,LNG,Cheniere Energy Inc,add,0.0,0.099555
+2026-12-21,SPY,ROIV,Roivant Sciences Ltd,add,0.0,0.036014
+2026-12-21,SPY,MOS,Mosaic Co/The,cut,0.010647,0.0
+2026-12-21,SPY,ARE,Alexandria Real Estate Equit,cut,0.009699,0.0
+2026-12-21,QQQ,ANT,Anthropic,add,0.0,0.0
+2026-12-21,QQQ,GM,General Motors,add,0.0,0.0
+2026-12-21,QQQ,HLT,Hilton Worldwide,add,0.0,0.0
+2026-12-21,QQQ,KMB,Kimberly-Clark,add,0.0,0.0
+2026-12-21,QQQ,MDLN,Medline Inc.,add,0.0,0.0
+2026-12-21,QQQ,ALNY,Alnylam Pharmaceuticals,cut,0.0,0.0
+2026-12-21,QQQ,CRWV,CoreWeave,cut,0.0,0.0
+2026-12-21,QQQ,DXCM,DexCom,cut,0.0,0.0
+2026-12-21,QQQ,MCHP,Microchip Technology,cut,0.0,0.0
+2026-12-21,QQQ,ODFL,Old Dominion Freight Line,cut,0.0,0.0
+2026-12-21,IWM,ORKA,"Oruka Therapeutics, Inc.",top,0.0,0.26
+2026-12-21,IWM,HUT,Hut 8 Corp.,top,0.0,0.26
+2026-12-21,IWM,FCFS,"FirstCash Holdings, Inc.",top,0.0,0.26
+2026-12-21,IWM,PCVX,"Vaxcyte, Inc.",out,0.25,0.0
+2026-12-21,IWM,CYTK,"Cytokinetics, Incorporated",out,0.25,0.0
+2026-12-21,IWM,ONB,Old National Bancorp,out,0.25,0.0
+2026-12-21,MTUM,MPC,Marathon Petroleum Corporation,top,0.0,1.14
+2026-12-21,MTUM,VLO,Valero Energy Corporation,top,0.0,1.14
+2026-12-21,MTUM,WDC,Western Digital Corporation,out,1.17,0.0
+2026-12-21,MTUM,LRCX,Lam Research Corporation,out,1.15,0.0
+2026-12-21,SPMO,MU,"Micron Technology, Inc.",down,8.99,8.4
