@@ -24,3 +24,9 @@ date,etf,s,n,act,w0,w1
 2026-12-21,MTUM,WDC,Western Digital Corporation,out,1.17,0.0
 2026-12-21,MTUM,LRCX,Lam Research Corporation,out,1.15,0.0
 2026-12-21,SPMO,MU,"Micron Technology, Inc.",down,8.99,8.4
+2026-12-22,IWM,SM,SM Energy Company,top,0.0,0.26
+2026-12-22,IWM,HUT,Hut 8 Corp.,out,0.26,0.0
+2026-12-22,MDY,TGTX,Tg Therapeutics Inc.,add,0.0,0.274378
+2026-12-22,MDY,LTH,Life Time Group Holdings Inc.,add,0.0,0.249245
+2026-12-22,MDY,ROIV,Roivant Sciences Ltd.,cut,0.675388,0.0
+2026-12-22,MDY,WHR,Whirlpool Corporation,cut,0.043255,0.0
