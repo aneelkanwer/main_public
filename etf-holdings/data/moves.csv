@@ -34,3 +34,4 @@ date,etf,s,n,act,w0,w1
 2026-12-23,MDY,SSNC,Ss&C Technologies Holdings Inc.,add,0.0,0.49067
 2026-12-23,MDY,KBR,Kbr Inc.,cut,0.135484,0.0
 2026-12-24,IWM,FCFS,"FirstCash Holdings, Inc.",out,0.26,0.0
+2026-12-25,IWM,FCFS,"FirstCash Holdings, Inc.",top,0.0,0.25
