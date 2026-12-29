@@ -1,48 +1,48 @@
 Section,Name,Close,Daily Change%,MTD %,YTD %,P/E,As of
-Regional Markets,Saudi Arabia,9765.0,-0.66,-3.53,-6.92,13.75,2026-12-27
+Regional Markets,Saudi Arabia,9749.17,-0.16,-3.68,-7.07,13.75,2026-12-28
 Regional Markets,Dubai (DFM),,,,,11.49,
-Regional Markets,Abu Dhabi (ADX),10116.2,0.03,-0.14,1.24,11.49,2026-12-25
-Regional Markets,Kuwait (KSE),8988.51,-0.16,,,15.79,2026-12-27
-Regional Markets,Qatar (QE),10479.13,-0.13,2.23,-2.63,11.65,2026-12-27
+Regional Markets,Abu Dhabi (ADX),10157.44,0.41,0.27,1.65,11.49,2026-12-28
+Regional Markets,Kuwait (KSE),,,,,15.79,
+Regional Markets,Qatar (QE),10562.12,0.79,3.04,-1.86,11.65,2026-12-28
 Regional Markets,Oman (MSM),,,,,11.65,
 Regional Markets,Bahrain (BSE),,,,,9.06,
-Regional Markets,Egypt (EGX30),50716.6,-0.09,-0.85,21.25,6.12,2026-12-27
-Global Markets,Dow Jones,50539.1484,0.86,-0.56,5.15,19.56,2026-12-24
-Global Markets,Nasdaq,25187.1504,0.63,2.89,8.37,25.34,2026-12-24
-Global Markets,S&P 500,7430.9302,0.71,1.17,8.55,27.36,2026-12-24
+Regional Markets,Egypt (EGX30),50669.4,-0.09,-0.94,21.13,6.12,2026-12-28
+Global Markets,Dow Jones,50481.9219,-0.11,-0.67,5.03,19.55,2026-12-28
+Global Markets,Nasdaq,25090.6309,-0.38,2.5,7.95,25.23,2026-12-28
+Global Markets,S&P 500,7418.9702,-0.16,1.01,8.38,27.36,2026-12-28
 Global Markets,FTSE 100,10938.0,0.28,2.27,10.14,18.29,2026-12-24
-Global Markets,Germany DAX 30,26305.6191,1.41,3.67,7.41,18.25,2026-12-23
-Global Markets,France CAC 40,8382.2002,0.32,2.85,2.86,18.75,2026-12-24
-Global Markets,Japan Nikkei 225,60245.0391,-0.61,0.29,19.68,18.28,2026-12-25
-Global Markets,Brazil IBOVESPA,166987.0,0.63,-6.37,3.64,10.2,2026-12-23
-Global Markets,Hong Kong Hang Seng,22697.4102,0.46,-0.9,-11.44,17.03,2026-12-24
-Global Markets,South Korea KOSPI,5246.4302,0.44,0.48,24.49,16.48,2026-12-24
-Global Markets,China Shanghai Composite,3557.7371,-0.73,-3.18,-10.36,15.92,2026-12-25
+Global Markets,Germany DAX 30,26454.5801,0.57,4.26,8.02,18.25,2026-12-28
+Global Markets,France CAC 40,8401.1602,0.23,3.08,3.09,18.75,2026-12-28
+Global Markets,Japan Nikkei 225,59947.2695,-0.49,-0.21,19.09,18.28,2026-12-28
+Global Markets,Brazil IBOVESPA,166997.0,0.01,-6.36,3.64,10.2,2026-12-28
+Global Markets,Hong Kong Hang Seng,22383.5508,-1.38,-2.27,-12.67,17.03,2026-12-28
+Global Markets,South Korea KOSPI,5139.0898,-2.05,-1.57,21.95,16.48,2026-12-28
+Global Markets,China Shanghai Composite,3553.6699,-0.11,-3.29,-10.46,15.92,2026-12-28
 Global Markets,Australia ASX 200,9026.9004,0.65,1.1,3.59,20.35,2026-12-24
-Global Markets,India Sensex,82179.2031,-0.95,-3.34,-3.57,23.37,2026-12-24
-Global Markets,MSCI EM,1464.39,0.83,-3.91,4.27,17.14,2026-12-27
-Global Markets,MSCI World,4753.5,0.69,1.04,7.29,24.69,2026-12-24
+Global Markets,India Sensex,82519.0781,0.41,-2.94,-3.17,23.37,2026-12-28
+Global Markets,MSCI EM,1451.21,-0.9,-4.78,3.34,17.14,2026-12-28
+Global Markets,MSCI World,4746.5,-0.15,0.89,7.13,24.69,2026-12-28
 Commodity Markets,Arab Light Crude ($/bbl),,,,,,
-Commodity Markets,Brent Crude ($/bbl),90.8,0.17,-5.08,49.22,,2026-12-24
-Commodity Markets,Texas crude ($/bbl),80.93,-0.44,-1.78,40.94,,2026-12-24
-Commodity Markets,Natural Gas ($/mmbtu),3.444,-2.79,1.8,-6.57,,2026-12-24
-Commodity Markets,Gold ($/oz),3646.7,0.78,-0.52,-16.0,,2026-12-24
-Commodity Markets,Silver ($/oz),42.424,2.32,-1.15,-39.51,,2026-12-24
-Commodity Markets,Steel ($/ton),1421.0,0.35,1.28,51.98,,2026-12-24
+Commodity Markets,Brent Crude ($/bbl),90.15,-0.72,-5.76,48.15,,2026-12-28
+Commodity Markets,Texas crude ($/bbl),79.89,-1.29,-3.05,39.13,,2026-12-28
+Commodity Markets,Natural Gas ($/mmbtu),2.987,-13.27,-11.71,-18.96,,2026-12-28
+Commodity Markets,Gold ($/oz),3603.1001,-1.2,-1.71,-17.0,,2026-12-28
+Commodity Markets,Silver ($/oz),41.553,-2.05,-3.18,-40.75,,2026-12-28
+Commodity Markets,Steel ($/ton),1421.0,0.0,1.28,51.98,,2026-12-28
 Commodity Markets,Iron Ore (CNY/MT),,,,,,
-Commodity Markets,Aluminum ($/MT),2735.5,-0.75,-3.23,-5.88,,2026-12-24
-Commodity Markets,Copper ($/MT),12026.2019,0.81,-0.13,-3.11,,2026-12-24
-Commodity Markets,Sugar ($/lb),17.5,-0.96,-6.32,16.59,,2026-12-24
+Commodity Markets,Aluminum ($/MT),2655.75,-2.92,-6.05,-8.62,,2026-12-28
+Commodity Markets,Copper ($/MT),11893.9249,-1.1,-1.23,-4.17,,2026-12-28
+Commodity Markets,Sugar ($/lb),17.09,-2.34,-8.51,13.86,,2026-12-28
 Commodity Markets,SMP* (EUR/MT),,,,,,
-Currency/ Cryptocurrency,Dollar Index,106.06,-0.29,1.6,7.92,,2026-12-24
-Currency/ Cryptocurrency,Euro,1.0675,-0.26,-2.37,-9.13,,2026-12-24
-Currency/ Cryptocurrency,Japanese Yen,161.809,0.12,1.41,3.45,,2026-12-24
-Currency/ Cryptocurrency,Sterling Pound,1.275,-0.37,-2.64,-5.32,,2026-12-24
-Currency/ Cryptocurrency,Canadian Dollar,0.6961,-0.16,-0.79,-4.68,,2026-12-24
-Currency/ Cryptocurrency,Swiss Franc,1.1555,-0.07,-3.33,-8.52,,2026-12-24
-Currency/ Cryptocurrency,Australian Dollar,0.6503,-0.03,-2.17,-2.91,,2026-12-24
-Currency/ Cryptocurrency,Chinese Yuan,6.7052,0.0,0.62,-4.16,,2026-12-24
-Currency/ Cryptocurrency,Indian Rupee,92.849,0.11,-0.15,3.43,,2026-12-24
-Currency/ Cryptocurrency,Bitcoin,49297.6445,-1.12,-17.2,-43.67,,2026-12-26
-Currency/ Cryptocurrency,Ethereum,1578.0806,-0.61,-5.11,-46.81,,2026-12-26
-Currency/ Cryptocurrency,Ripple,0.8038,-1.83,-14.68,-56.31,,2026-12-26
+Currency/ Cryptocurrency,Dollar Index,106.4,0.32,1.93,8.26,,2026-12-28
+Currency/ Cryptocurrency,Euro,1.0698,0.22,-2.15,-8.93,,2026-12-28
+Currency/ Cryptocurrency,Japanese Yen,161.907,0.06,1.47,3.51,,2026-12-28
+Currency/ Cryptocurrency,Sterling Pound,1.2786,0.28,-2.37,-5.06,,2026-12-28
+Currency/ Cryptocurrency,Canadian Dollar,0.697,0.14,-0.66,-4.55,,2026-12-28
+Currency/ Cryptocurrency,Swiss Franc,1.1594,0.34,-3.01,-8.21,,2026-12-28
+Currency/ Cryptocurrency,Australian Dollar,0.651,0.1,-2.07,-2.81,,2026-12-28
+Currency/ Cryptocurrency,Chinese Yuan,6.7052,0.0,0.62,-4.16,,2026-12-28
+Currency/ Cryptocurrency,Indian Rupee,92.8391,-0.01,-0.16,3.42,,2026-12-28
+Currency/ Cryptocurrency,Bitcoin,49236.9883,-0.12,-17.3,-43.73,,2026-12-27
+Currency/ Cryptocurrency,Ethereum,1577.5526,-0.03,-5.14,-46.83,,2026-12-27
+Currency/ Cryptocurrency,Ripple,0.7893,-1.82,-16.22,-57.1,,2026-12-27
