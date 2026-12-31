@@ -1,0 +1,48 @@
+name: lorna-manual
+
+# One-off fixes to the Lorna IC log (31 Dec 2026): delete an open LORNA_IC trade by its entry credit, then post a message.
+on:
+  workflow_dispatch:
+    inputs:
+      del_e:
+        description: 'Entry credit of the open LORNA_IC trade to delete (blank = none)'
+        default: ''
+      msg:
+        description: 'LORNA_IC message to post (blank = none)'
+        default: ''
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the site key (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: worker.js
+      - name: Site key (masked)
+        run: |
+          k=$(grep -o "HOOK_KEY = '[^']*'" private/worker.js | cut -d"'" -f2)
+          echo "::add-mask::$k"; echo "HOOK_KEY=$k" >> "$GITHUB_ENV"
+      - name: Delete and post
+        env:
+          DEL_E: ${{ inputs.del_e }}
+          MSG: ${{ inputs.msg }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          S = 'https://main.aneel-kanwer.workers.dev'; K = os.environ['HOOK_KEY']
+          UA = {'User-Agent': 'lorna-manual'}
+          if os.environ.get('DEL_E'):
+              T = json.loads(urllib.request.urlopen(urllib.request.Request(S + '/api/sushi/trades?sys=all', headers=UA), timeout=30).read())
+              hit = [t for t in T if t.get('sys') == 'LORNA_IC' and t.get('res') == 'Open' and abs((t.get('e') or 0) - float(os.environ['DEL_E'])) < 1e-6]
+              print('matching open trades:', [(t['et'], t['e']) for t in hit])
+              for t in hit:
+                  r = urllib.request.urlopen(urllib.request.Request(S + '/hook/sushi?k=' + K + '&del=' + urllib.parse.quote(t['et']), method='POST', headers=UA), timeout=30)
+                  print('delete', t['et'], r.read()[:200])
+          if os.environ.get('MSG'):
+              r = urllib.request.urlopen(urllib.request.Request(S + '/hook/sushi?k=' + K, data=os.environ['MSG'].encode(), method='POST', headers=UA), timeout=30)
+              print('post', r.read()[:200])
+          PY

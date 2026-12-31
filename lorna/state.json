@@ -1,14 +1,14 @@
 {
  "open": {
   "exp": "2027-01-08",
-  "sp": 7105.0,
-  "lp": 7080.0,
-  "sc": 7400.0,
-  "lc": 7425.0,
-  "credit": 6.9,
+  "sp": 7115.0,
+  "lp": 7090.0,
+  "sc": 7395.0,
+  "lc": 7420.0,
+  "credit": 8.0,
   "tue": "2027-01-05",
-  "spot": 7264.08,
-  "t": "2026-12-31T11:25:21.942554-05:00"
+  "spot": 7245.0,
+  "t": "2026-12-31T11:37:38.276591-05:00"
  },
  "week": [
   2026,
@@ -27,5 +27,19 @@
    "t": "2026-12-24T11:45:31.337475-05:00"
   },
   "note": "Time exit due Tue 29 Dec 15:30 ET never ran: GitHub jobs stopped 28-31 Dec (minutes used up). Cleared unscored on Aneel's request, 31 Dec 2026."
+ },
+ "replaced": {
+  "condor": {
+   "exp": "2027-01-08",
+   "sp": 7105.0,
+   "lp": 7080.0,
+   "sc": 7400.0,
+   "lc": 7425.0,
+   "credit": 6.9,
+   "tue": "2027-01-05",
+   "spot": 7264.08,
+   "t": "2026-12-31T11:25:21.942554-05:00"
+  },
+  "note": "Replaced 31 Dec 2026 on Aneel's request with an 8.00-credit condor (shorts moved in)."
  }
 }
