@@ -1,0 +1,12 @@
+name: diag site
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for B in https://kanwerdesk.com https://main.aneel-kanwer.workers.dev; do
+            for p in /today/ /performance/ "/api/gexdb?doc=gex_live" /api/calendar /api/sushi/trades /etf-holdings/ /api/tg/setup; do
+              curl -s -o /dev/null -w "$B$p %{http_code}\n" --max-time 20 "$B$p"
+            done
+          done
