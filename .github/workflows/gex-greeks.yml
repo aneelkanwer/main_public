@@ -1,0 +1,41 @@
+name: GEX - dealer greeks
+
+# Moved here from the private main repo on 31 Dec 2026 for free minutes. Code stays in aneelkanwer/main (read-only key).
+# Dealer gamma, vanna, vega, charm across every SPX expiry for Options > Dealer Greeks. QUIET: no levels in the public log.
+on:
+  schedule:
+    - cron: "5 8-13 * * 1-5"       # 03:05-08:05 ET pre-market, SPX from ES
+    - cron: "40 13 * * 1-5"        # 08:40 ET
+    - cron: "5,35 14-20 * * 1-5"   # session
+    - cron: "15 21 * * 1-5"        # after the close
+  workflow_dispatch:
+
+concurrency:
+  group: gex-greeks
+  cancel-in-progress: true
+
+jobs:
+  greeks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: |
+            gex/engine
+            worker.js
+      - name: Site key from the private worker (masked)
+        run: |
+          k=$(grep -o "HOOK_KEY = '[^']*'" private/worker.js | cut -d"'" -f2)
+          echo "::add-mask::$k"; echo "HOOK_KEY=$k" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance numpy scipy
+      - env:
+          QUIET: "1"
+        run: python private/gex/engine/greeks.py

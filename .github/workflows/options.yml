@@ -1,0 +1,39 @@
+name: Options - chains
+
+# Moved here from the private main repo on 31 Dec 2026 for free minutes. Code stays in aneelkanwer/main (read-only key).
+# SPY, QQQ and SPX chains from Yahoo, posted to the site. Every 30 min in the US session, plus one after the close.
+on:
+  schedule:
+    - cron: "5,35 14-20 * * 1-5"
+    - cron: "10 21 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  group: options
+  cancel-in-progress: true
+
+jobs:
+  chains:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: |
+            options/engine
+            worker.js
+      - name: Site key from the private worker (masked)
+        run: |
+          k=$(grep -o "HOOK_KEY = '[^']*'" private/worker.js | cut -d"'" -f2)
+          echo "::add-mask::$k"; echo "HOOK_KEY=$k" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance
+      - env:
+          EARN: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: python private/options/engine/fetch.py

@@ -1,0 +1,37 @@
+name: Supply & Demand zones
+
+# Moved here from the private main repo on 31 Dec 2026 for free minutes. Code stays in aneelkanwer/main (read-only key).
+# ES supply and demand zones (Jon rule, 4H + daily) for Options > Supply & Demand and the plans on US Today.
+on:
+  schedule:
+    - cron: "10 1,5,9,13,17,21 * * 1-5"
+    - cron: "10 23 * * 0"
+  workflow_dispatch:
+
+concurrency:
+  group: sd-zones
+  cancel-in-progress: true
+
+jobs:
+  zones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: |
+            sd/engine
+            worker.js
+      - name: Site key from the private worker (masked)
+        run: |
+          k=$(grep -o "HOOK_KEY = '[^']*'" private/worker.js | cut -d"'" -f2)
+          echo "::add-mask::$k"; echo "HOOK_KEY=$k" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance numpy pandas
+      - run: python private/sd/engine/zones.py

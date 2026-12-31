@@ -1,0 +1,38 @@
+name: lorna-ic
+
+# Moved here from the private main repo on 31 Dec 2026 for free minutes. Code stays in aneelkanwer/main (read-only key);
+# the open condor (state.json) lives in this repo now. Lorna Bot SPX iron condor, paper-traded by rule, logged to the tracker.
+on:
+  schedule: [{cron: '5,35 13-21 * * 1-5'}]
+  workflow_dispatch:
+
+permissions: {contents: write}
+concurrency: {group: lorna-ic, cancel-in-progress: false}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: |
+            lorna/ic.py
+            worker.js
+      - name: Site key from the private worker (masked)
+        run: |
+          k=$(grep -o "HOOK_KEY = '[^']*'" private/worker.js | cut -d"'" -f2)
+          echo "::add-mask::$k"; echo "HOOK_KEY=$k" >> "$GITHUB_ENV"
+      - run: cp private/lorna/ic.py lorna/ && rm -rf private
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests
+      - run: python lorna/ic.py
+      - run: |
+          git config user.name 'lorna-ic'; git config user.email 'actions@github.com'
+          git add lorna/state.json
+          git diff --cached --quiet || (git commit -m 'Lorna IC state' && for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done)
