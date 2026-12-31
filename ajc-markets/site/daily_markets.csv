@@ -1,48 +1,48 @@
 Section,Name,Close,Daily Change%,MTD %,YTD %,P/E,As of
-Regional Markets,Saudi Arabia,9748.17,-0.01,-3.69,-7.08,13.64,2026-12-29
-Regional Markets,Dubai (DFM),6933.33,1.34,2.65,14.66,11.54,2026-12-29
-Regional Markets,Abu Dhabi (ADX),10188.56,0.31,0.57,1.96,11.54,2026-12-29
-Regional Markets,Kuwait (KSE),9038.03,0.55,,,15.71,2026-12-29
-Regional Markets,Qatar (QE),10591.42,0.28,3.32,-1.59,11.67,2026-12-29
+Regional Markets,Saudi Arabia,9765.54,0.18,-3.52,-6.91,13.63,2026-12-30
+Regional Markets,Dubai (DFM),6947.21,0.2,2.86,14.89,11.7,2026-12-30
+Regional Markets,Abu Dhabi (ADX),10196.18,0.07,0.65,2.04,11.7,2026-12-30
+Regional Markets,Kuwait (KSE),9030.83,-0.08,,,15.72,2026-12-30
+Regional Markets,Qatar (QE),10505.31,-0.81,2.48,-2.39,11.74,2026-12-30
 Regional Markets,Oman (MSM),,,,,11.65,
 Regional Markets,Bahrain (BSE),,,,,9.06,
-Regional Markets,Egypt (EGX30),50818.3,0.29,-0.65,21.49,6.12,2026-12-29
-Global Markets,Dow Jones,50455.9414,-0.05,-0.72,4.98,19.53,2026-12-29
-Global Markets,Nasdaq,24936.3301,-0.61,1.87,7.29,24.92,2026-12-29
-Global Markets,S&P 500,7393.3999,-0.34,0.66,8.0,27.57,2026-12-29
-Global Markets,FTSE 100,10945.5,0.07,2.34,10.21,18.35,2026-12-29
-Global Markets,Germany DAX 30,26493.6406,0.15,4.41,8.18,18.28,2026-12-29
-Global Markets,France CAC 40,8396.0898,-0.06,3.02,3.03,18.79,2026-12-29
-Global Markets,Japan Nikkei 225,60755.8086,1.35,1.14,20.69,18.32,2026-12-29
-Global Markets,Brazil IBOVESPA,168225.0,0.74,-5.68,4.41,10.17,2026-12-29
-Global Markets,Hong Kong Hang Seng,22496.0898,0.5,-1.77,-12.23,17.1,2026-12-29
-Global Markets,South Korea KOSPI,5238.4399,1.93,0.33,24.31,16.58,2026-12-29
-Global Markets,China Shanghai Composite,3562.502,0.25,-3.05,-10.24,15.74,2026-12-29
-Global Markets,Australia ASX 200,9078.0,0.57,1.67,4.17,20.53,2026-12-29
-Global Markets,India Sensex,82181.9766,-0.41,-3.34,-3.57,23.19,2026-12-29
-Global Markets,MSCI EM,1467.17,1.1,-3.73,4.47,17.23,2026-12-29
-Global Markets,MSCI World,4737.1001,-0.2,0.69,6.92,24.84,2026-12-29
+Regional Markets,Egypt (EGX30),51034.9,0.43,-0.23,22.01,6.12,2026-12-30
+Global Markets,Dow Jones,49962.5117,-0.98,-1.69,3.95,19.33,2026-12-30
+Global Markets,Nasdaq,24729.8203,-0.83,1.02,6.4,24.64,2026-12-30
+Global Markets,S&P 500,7331.4399,-0.84,-0.18,7.1,27.55,2026-12-30
+Global Markets,FTSE 100,10948.5996,0.03,2.37,10.24,18.38,2026-12-30
+Global Markets,Germany DAX 30,26585.0605,0.35,4.77,8.55,18.36,2026-12-30
+Global Markets,France CAC 40,8405.0098,0.11,3.13,3.14,18.83,2026-12-30
+Global Markets,Japan Nikkei 225,61060.4609,0.5,1.65,21.3,18.37,2026-12-30
+Global Markets,Brazil IBOVESPA,168104.0,-0.07,-5.74,4.33,10.19,2026-12-30
+Global Markets,Hong Kong Hang Seng,22723.8105,1.01,-0.78,-11.34,17.05,2026-12-30
+Global Markets,South Korea KOSPI,5177.7998,-1.16,-0.83,22.87,16.28,2026-12-30
+Global Markets,China Shanghai Composite,3583.5691,0.59,-2.47,-9.71,15.77,2026-12-30
+Global Markets,Australia ASX 200,9075.7998,-0.02,1.64,4.15,20.56,2026-12-30
+Global Markets,India Sensex,81546.4219,-0.77,-4.09,-4.31,23.3,2026-12-30
+Global Markets,MSCI EM,1464.58,-0.18,-3.9,4.29,17.16,2026-12-30
+Global Markets,MSCI World,4708.5,-0.6,0.08,6.28,24.84,2026-12-30
 Commodity Markets,Arab Light Crude ($/bbl),,,,,,
-Commodity Markets,Brent Crude ($/bbl),89.37,-0.87,-6.58,46.87,,2026-12-29
-Commodity Markets,Texas crude ($/bbl),78.93,-1.2,-4.21,37.46,,2026-12-29
-Commodity Markets,Natural Gas ($/mmbtu),3.08,3.11,-8.96,-16.44,,2026-12-29
-Commodity Markets,Gold ($/oz),3564.2,-1.08,-2.77,-17.9,,2026-12-29
-Commodity Markets,Silver ($/oz),41.133,-1.01,-4.16,-41.35,,2026-12-29
-Commodity Markets,Steel ($/ton),1421.0,0.0,1.28,51.98,,2026-12-29
+Commodity Markets,Brent Crude ($/bbl),87.03,-2.62,-9.02,43.02,,2026-12-30
+Commodity Markets,Texas crude ($/bbl),76.36,-3.26,-7.33,32.99,,2026-12-30
+Commodity Markets,Natural Gas ($/mmbtu),2.748,-10.78,-18.77,-25.45,,2026-12-30
+Commodity Markets,Gold ($/oz),3533.6001,-0.86,-3.61,-18.6,,2026-12-30
+Commodity Markets,Silver ($/oz),40.274,-2.09,-6.16,-42.58,,2026-12-30
+Commodity Markets,Steel ($/ton),1461.0,2.81,4.13,56.26,,2026-12-30
 Commodity Markets,Iron Ore (CNY/MT),,,,,,
-Commodity Markets,Aluminum ($/MT),2670.0,0.54,-5.55,-8.13,,2026-12-29
-Commodity Markets,Copper ($/MT),11856.4459,-0.32,-1.54,-4.48,,2026-12-29
-Commodity Markets,Sugar ($/lb),17.17,0.47,-8.08,14.39,,2026-12-29
+Commodity Markets,Aluminum ($/MT),2631.25,-1.45,-6.92,-9.46,,2026-12-30
+Commodity Markets,Copper ($/MT),11976.5979,1.01,-0.54,-3.51,,2026-12-30
+Commodity Markets,Sugar ($/lb),16.97,-1.16,-9.15,13.06,,2026-12-30
 Commodity Markets,SMP* (EUR/MT),,,,,,
-Currency/ Cryptocurrency,Dollar Index,106.81,0.39,2.32,8.68,,2026-12-29
-Currency/ Cryptocurrency,Euro,1.0676,-0.21,-2.36,-9.12,,2026-12-29
-Currency/ Cryptocurrency,Japanese Yen,162.583,0.42,1.89,3.94,,2026-12-29
-Currency/ Cryptocurrency,Sterling Pound,1.2778,-0.06,-2.43,-5.12,,2026-12-29
-Currency/ Cryptocurrency,Canadian Dollar,0.6969,-0.02,-0.68,-4.56,,2026-12-29
-Currency/ Cryptocurrency,Swiss Franc,1.1565,-0.26,-3.25,-8.44,,2026-12-29
-Currency/ Cryptocurrency,Australian Dollar,0.6515,0.07,-2.0,-2.74,,2026-12-29
-Currency/ Cryptocurrency,Chinese Yuan,6.7052,0.0,0.62,-4.16,,2026-12-29
-Currency/ Cryptocurrency,Indian Rupee,93.4999,0.71,0.55,4.16,,2026-12-29
-Currency/ Cryptocurrency,Bitcoin,48965.0312,-0.55,-17.76,-44.05,,2026-12-28
-Currency/ Cryptocurrency,Ethereum,1572.8896,-0.3,-5.42,-46.99,,2026-12-28
-Currency/ Cryptocurrency,Ripple,0.7722,-2.16,-18.03,-58.03,,2026-12-28
+Currency/ Cryptocurrency,Dollar Index,107.0,0.18,2.5,8.87,,2026-12-30
+Currency/ Cryptocurrency,Euro,1.0629,-0.44,-2.78,-9.52,,2026-12-30
+Currency/ Cryptocurrency,Japanese Yen,162.736,0.09,1.99,4.04,,2026-12-30
+Currency/ Cryptocurrency,Sterling Pound,1.2732,-0.36,-2.78,-5.46,,2026-12-30
+Currency/ Cryptocurrency,Canadian Dollar,0.6939,-0.43,-1.1,-4.97,,2026-12-30
+Currency/ Cryptocurrency,Swiss Franc,1.1522,-0.37,-3.61,-8.78,,2026-12-30
+Currency/ Cryptocurrency,Australian Dollar,0.6495,-0.3,-2.29,-3.03,,2026-12-30
+Currency/ Cryptocurrency,Chinese Yuan,6.7052,0.0,0.62,-4.16,,2026-12-30
+Currency/ Cryptocurrency,Indian Rupee,93.5725,0.08,0.63,4.24,,2026-12-30
+Currency/ Cryptocurrency,Bitcoin,48033.0781,-1.9,-19.32,-45.11,,2026-12-29
+Currency/ Cryptocurrency,Ethereum,1536.2314,-2.33,-7.63,-48.22,,2026-12-29
+Currency/ Cryptocurrency,Ripple,0.7495,-2.95,-20.45,-59.27,,2026-12-29
