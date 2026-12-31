@@ -43,3 +43,5 @@ date,etf,s,n,act,w0,w1
 2026-12-29,SPMO,VLO,Valero Energy Corporation,out,0.97,0.0
 2026-12-30,SPMO,VLO,Valero Energy Corporation,top,0.0,1.01
 2026-12-30,SPMO,ADI,"Analog Devices, Inc.",out,0.98,0.0
+2026-12-31,IWM,FCFS,"FirstCash Holdings, Inc.",top,0.0,0.26
+2026-12-31,IWM,ORKA,"Oruka Therapeutics, Inc.",out,0.26,0.0
