@@ -1,0 +1,58 @@
+name: US Today - Market Map and Earnings
+
+# Moved here from the private main repo on 31 Dec 2026 for free minutes (it used most of main's 2,000).
+# Code stays in aneelkanwer/main; this job checks it out read-only, builds map.json and earn.json here,
+# and the US Today page on the main site reads them from this repo.
+on:
+  schedule:
+    - cron: "10 15 * * 1-5"     # 10:10 NY (winter) / 18:10 Riyadh
+    - cron: "10 17 * * 1-5"     # 12:10 NY / 20:10 Riyadh
+    - cron: "10 19 * * 1-5"     # 14:10 NY / 22:10 Riyadh
+    - cron: "25 21 * * 1-5"     # after the close / 00:25 Riyadh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-today
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the private code (read-only key)
+        uses: actions/checkout@v4
+        with:
+          repository: aneelkanwer/main
+          token: ${{ secrets.MAIN_READ }}
+          path: private
+          sparse-checkout: |
+            today/engine
+            today/requirements.txt
+            jb/site/data
+            minervini/site/data
+            qulla/site/data
+      - name: Put the code in place (cache stays in this repo)
+        run: |
+          cp private/today/engine/*.py today/engine/
+          cp private/today/requirements.txt today/
+          for d in jb minervini qulla; do mkdir -p $d/site; cp -r private/$d/site/data $d/site/ 2>/dev/null || true; done
+          rm -rf private
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r today/requirements.txt
+      - name: Build Market Map and Earnings data
+        working-directory: today
+        run: python -m engine.build
+      - name: Save results
+        run: |
+          git config user.name "us-today-bot"
+          git config user.email "us-today-bot@users.noreply.github.com"
+          git add -A today/site/data today/engine/cache
+          git commit -m "US Today data $(date -u +%F-%H%M)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep $((i*10)); done; exit 1
