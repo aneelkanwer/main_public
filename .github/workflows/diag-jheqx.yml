@@ -1,0 +1,35 @@
+name: diag jheqx
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip -q install yfinance pandas
+      - run: |
+          cat > b.py <<'PY'
+          import yfinance as yf, pandas as pd
+          px = yf.download(["JHEQX","SPY"], start="2014-01-01", auto_adjust=True, progress=False)["Close"].dropna()
+          print("range", px.index[0].date(), px.index[-1].date(), "last", px.iloc[-1].round(2).to_dict())
+          r = px.pct_change().dropna()
+          yrs = len(r)/252
+          cagr = (px.iloc[-1]/px.iloc[0])**(1/yrs)-1
+          vol = r.std()*252**0.5
+          dd = (px/px.cummax()-1).min()
+          print("CAGR", (cagr*100).round(2).to_dict(), "vol", (vol*100).round(2).to_dict(), "maxDD", (dd*100).round(2).to_dict())
+          print("growth of 100", (100*px.iloc[-1]/px.iloc[0]).round(1).to_dict())
+          q = px.resample("QE").last().pct_change().dropna()*100
+          down = q[q.SPY<0]; up = q[q.SPY>0]
+          print("quarters", len(q), "SPY down", len(down), "up", len(up))
+          print("down qtrs avg SPY %.2f JHEQX %.2f | up qtrs avg SPY %.2f JHEQX %.2f" % (down.SPY.mean(), down.JHEQX.mean(), up.SPY.mean(), up.JHEQX.mean()))
+          print("capture down %.0f%% up %.0f%%" % (down.JHEQX.mean()/down.SPY.mean()*100, up.JHEQX.mean()/up.SPY.mean()*100))
+          big = q[q.SPY<-5]
+          print("SPY quarters worse than -5%:"); print(big.round(2).to_string())
+          y = px.resample("YE").last().pct_change().dropna()*100
+          y.loc[px.resample("YE").last().index[0]] = (px.resample("YE").last().iloc[0]/px.iloc[0]-1)*100
+          print("years:"); print(y.sort_index().round(2).to_string())
+          for s,e in [("2020-02-19","2020-03-23"),("2022-01-03","2022-10-12"),("2018-09-20","2018-12-24"),("2025-02-19","2025-04-08")]:
+              a=px.loc[s:e]; print(s,e, ((a.iloc[-1]/a.iloc[0]-1)*100).round(2).to_dict())
+          PY
+          python b.py
