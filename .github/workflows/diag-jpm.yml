@@ -1,0 +1,53 @@
+name: diag jpm
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip -q install yfinance pandas scipy
+      - run: |
+          cat > b.py <<'PY'
+          import yfinance as yf, pandas as pd, numpy as np
+          from scipy.stats import norm
+          d = yf.download(["^GSPC","^VIX"], start="2013-12-01", auto_adjust=False, progress=False)["Close"].dropna()
+          s, v = d["^GSPC"], d["^VIX"]
+          idx = s.index
+          qe = [x.index[-1] for _, x in s.groupby(s.index.to_period("Q"))]
+          def bs_put(S,K,T,sig,r=0.03):
+              d1=(np.log(S/K)+(r+sig*sig/2)*T)/(sig*np.sqrt(T)); d2=d1-sig*np.sqrt(T)
+              return K*np.exp(-r*T)*norm.cdf(-d2)-S*norm.cdf(-d1)
+          def bs_call(S,K,T,sig,r=0.03):
+              d1=(np.log(S/K)+(r+sig*sig/2)*T)/(sig*np.sqrt(T)); d2=d1-sig*np.sqrt(T)
+              return S*norm.cdf(d1)-K*np.exp(-r*T)*norm.cdf(d2)
+          R=[]
+          for i in range(len(qe)-1):
+              d0,d1=qe[i],qe[i+1]; i0=idx.get_loc(d0); i1=idx.get_loc(d1)
+              if i1-i0<40 or i0<10 or i1+5>=len(idx): continue
+              S0=s.iloc[i0]; S1=s.iloc[i1]; vix=v.iloc[i0]/100
+              P,SP,C=S0*0.95,S0*0.80,S0*1.055
+              T=(i1-i0)/252
+              # put skew: OTM puts priced richer than ATM VIX; rough +4 vol pts at 5% OTM, +10 at 20% OTM, calls -3
+              ps = bs_put(S0,P,T,vix+0.04) - bs_put(S0,SP,T,vix+0.10)
+              cs = bs_call(S0,C,T,max(vix-0.03,0.08))
+              pay_ps = max(P-S1,0)-max(SP-S1,0); pay_c=max(S1-C,0)
+              R.append(dict(q=str(d1.to_period('Q')),
+                last5=(S1/s.iloc[i1-5]-1)*100, first5=(s.iloc[i1+5]/S1-1)*100, first1=(s.iloc[i1+1]/S1-1)*100,
+                qret=(S1/S0-1)*100,
+                sell_ps=(ps-pay_ps)/S0*100, sell_c=(cs-pay_c)/S0*100, buy_c=(pay_c-cs)/S0*100,
+                sell_ps_pts=ps-pay_ps, cs=cs, ps=ps))
+          df=pd.DataFrame(R)
+          def st(c, name):
+              x=df[c]; print(f"{name:42s} avg {x.mean():+.2f}%  win {int((x>0).sum())}/{len(x)}  worst {x.min():+.2f}%  best {x.max():+.2f}%  sum {x.sum():+.1f}%")
+          st('last5','Long SPX last 5 days into roll')
+          st('first1','Long SPX day after roll')
+          st('first5','Long SPX first 5 days after roll')
+          st('qret','Long SPX roll to roll')
+          st('sell_ps','Sell JPM put spread (5%/20% OTM) at roll')
+          st('sell_c','Sell JPM call (5.5% OTM) at roll')
+          st('buy_c','Buy JPM call (5.5% OTM) at roll')
+          print("avg premium: put spread %.2f%%  call %.2f%% of SPX" % ((df.ps/ (df.ps*0+1)).mean()/1, df.cs.mean()))
+          print(df[['q','last5','first5','qret','sell_ps','sell_c']].round(2).tail(12).to_string(index=False))
+          PY
+          python b.py
